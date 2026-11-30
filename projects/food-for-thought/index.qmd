@@ -1,9 +1,7 @@
 ---
 title: "Food for Thought: DC's Food Gap and Yelp Ratings"
 description: >-
-  Investigates DC's socioeconomic food gap through Yelp: which features drive high
-  ratings, whether higher-income neighborhoods have better-rated restaurants, and whether
-  a restaurant's rating can be predicted from its features.
+  Investigates DC's socioeconomic food gap through Yelp data. This investigates question such as: which features drive high ratings, whether higher-income neighborhoods have better-rated restaurants, are certain restaurant types more likely to be highly-rated, does food pricing impact rating, and whether a restaurant's rating can be predicted from its features.
 categories: [Data Science]
 date: 2024-12-05
 image: thumb.jpg
@@ -17,7 +15,6 @@ materials:
   - label: "Project site"
     url: https://ehealy.georgetown.domains/Yelp/
     type: site
-review: true        # draft text: edit the description, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
