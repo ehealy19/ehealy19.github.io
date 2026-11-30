@@ -1,9 +1,7 @@
 ---
 title: "Leading Ladies and Lost Revenue"
 description: >-
-  A causal analysis of whether casting a woman in the leading role changes a film's
-  worldwide box-office revenue. Films are matched with propensity score weighting on
-  genre, budget, release timing and a constructed star-power metric, with sentiment
+  Investigates the impact of gender bias in the film industry by employing a causal analysis of whether casting a woman in the leading role changes a film's worldwide box-office revenue. Films are matched on perceived similarity of characteristics through a propensity score weighting on genre, budget, release timing and a constructed star-power metric, with sentiment
   analysis of descriptions and taglines. IMDb rating serves as a robustness check.
 categories: [Data Science]
 date: 2025-08-11
@@ -20,7 +18,6 @@ materials:
     file: site/index.html
     type: site
 featured: true      # shows on the home page under Recent work
-review: true        # draft text: edit the description, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
