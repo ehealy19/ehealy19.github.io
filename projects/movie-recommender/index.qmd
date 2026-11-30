@@ -13,12 +13,34 @@ school: "Georgetown University"
 term: "Spring 2025"
 team: "Team of 3"
 kind: "Slides"
-tools: ["Web scraping", "Gemini API", "Cosine similarity"]
+tools: ["Python", "Web scraping", "OMDb API", "Gemini API", "Cosine similarity", "Gradio"]
 materials:
   - label: "Presentation"
     file: presentation.pdf
     type: pdf
-review: true        # draft text: edit the description, then delete this line
+  - label: "Code on GitHub"
+    url: https://github.com/ehealy19/Smart_Movie_Recommender
+    type: code
 ---
 
-<!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
+## Try it yourself
+
+The recommender runs as a small Gradio web app. You type in movies you like and it returns the five closest matches, ranked by cosine similarity.
+
+1. **Get the code.** Clone or download the [GitHub repo](https://github.com/ehealy19/Smart_Movie_Recommender).
+2. **Set up Python.** Activate a Python environment (the course used one named `dsan5400`).
+3. **Install the package.** In `src/`, install the requirements and then the package itself (`setup.py` is inside `smartmovierecommender`):
+
+   ```bash
+   cd smartmovierecommender
+   pip install -r requirements.txt
+   cd ..
+   pip install -e smartmovierecommender
+   ```
+
+4. **Launch the app.** Go to the project root (where `app.py` is) and run `python app.py`.
+5. **Open it in your browser.** Click the local link printed in the terminal.
+6. **Get recommendations.** Enter a few movie titles and the app suggests five films to watch next.
+
+The repo is a copy of the team's DSAN 5400 project, kept for viewing.
+

@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "projects/movie-recommender/index.html#try-it-yourself",
+    "href": "projects/movie-recommender/index.html#try-it-yourself",
+    "title": "Smart Movie Recommender",
+    "section": "Try it yourself",
+    "text": "Try it yourself\nThe recommender runs as a small Gradio web app. You type in movies you like and it returns the five closest matches, ranked by cosine similarity.\n\nGet the code. Clone or download the GitHub repo.\nSet up Python. Activate a Python environment (the course used one named dsan5400).\nInstall the package. In src/, install the requirements and then the package itself (setup.py is inside smartmovierecommender):\ncd smartmovierecommender\npip install -r requirements.txt\ncd ..\npip install -e smartmovierecommender\nLaunch the app. Go to the project root (where app.py is) and run python app.py.\nOpen it in your browser. Click the local link printed in the terminal.\nGet recommendations. Enter a few movie titles and the app suggests five films to watch next.\n\nThe repo is a copy of the team’s DSAN 5400 project, kept for viewing."
+  },
+  {
     "objectID": "resume.html#resume",
     "href": "resume.html#resume",
     "title": "Resume",

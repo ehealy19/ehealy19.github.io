@@ -22,6 +22,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -146,9 +181,26 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="lh-block"><div class="lh-wrap lh-project" style="--c: var(--ds)"><a class="lh-back" href="../../projects.html">← All projects</a><div class="lh-detail"><div><div class="lh-meta" style="justify-content:flex-start;gap:14px"><span class="subj">Data Science</span><span>DSAN 5400 · Spring 2025</span></div><h1>Smart Movie Recommender</h1><div class="lh-lead">
 <p>A movie recommender built in four steps: scraping IMDb and querying Gemini for data, cleaning and normalizing features, computing cosine similarity between films, and an interface that turns a user’s input into suggestions.</p>
+<section id="try-it-yourself" class="level2">
+<h2 data-anchor-id="try-it-yourself">Try it yourself</h2>
+<p>The recommender runs as a small Gradio web app. You type in movies you like and it returns the five closest matches, ranked by cosine similarity.</p>
+<ol type="1">
+<li><p><strong>Get the code.</strong> Clone or download the <a href="https://github.com/ehealy19/Smart_Movie_Recommender">GitHub repo</a>.</p></li>
+<li><p><strong>Set up Python.</strong> Activate a Python environment (the course used one named <code>dsan5400</code>).</p></li>
+<li><p><strong>Install the package.</strong> In <code>src/</code>, install the requirements and then the package itself (<code>setup.py</code> is inside <code>smartmovierecommender</code>):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> smartmovierecommender</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> install <span class="at">-r</span> requirements.txt</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> ..</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> install <span class="at">-e</span> smartmovierecommender</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p><strong>Launch the app.</strong> Go to the project root (where <code>app.py</code> is) and run <code>python app.py</code>.</p></li>
+<li><p><strong>Open it in your browser.</strong> Click the local link printed in the terminal.</p></li>
+<li><p><strong>Get recommendations.</strong> Enter a few movie titles and the app suggests five films to watch next.</p></li>
+</ol>
+<p>The repo is a copy of the team’s DSAN 5400 project, kept for viewing.</p>
 
 
-</div><div class="lh-materials"><a class="lh-btn primary" href="presentation.pdf" target="_blank" rel="noopener">Open presentation<span class="lh-mono">PDF</span></a></div><div class="lh-draftnote"><strong>Draft text.</strong> Review this summary, then delete the <code>review: true</code> line in this page's index.qmd.</div></div><div class="lh-facts"><dl><div><dt>Course</dt><dd>DSAN 5400: Computational Linguistics with Advanced Python</dd></div><div><dt>School</dt><dd>Georgetown University</dd></div><div><dt>When</dt><dd>Spring 2025</dd></div><div><dt>Team</dt><dd>Team of 3</dd></div><div><dt>Tools</dt><dd><div class="lh-tools"><span class="lh-tool">Web scraping</span><span class="lh-tool">Gemini API</span><span class="lh-tool">Cosine similarity</span></div></dd></div><div><dt>Materials</dt><dd>Presentation</dd></div></dl></div></div><section class="lh-viewer" data-lh-viewer="" data-thumb="thumb.jpg"><div class="lh-viewer-bar"><div class="tabs"><button type="button" data-type="pdf" data-src="presentation.pdf" aria-pressed="false">Presentation</button></div><a data-open="" href="#" target="_blank" rel="noopener">Open in new tab ↗</a></div><div class="lh-stage"><img src="thumb.jpg" alt=""></div></section></div></div>
+</section></div><div class="lh-materials"><a class="lh-btn primary" href="presentation.pdf" target="_blank" rel="noopener">Open presentation<span class="lh-mono">PDF</span></a><a class="lh-btn" href="https://github.com/ehealy19/Smart_Movie_Recommender" target="_blank" rel="noopener">Code on GitHub ↗<span class="lh-mono">code</span></a></div></div><div class="lh-facts"><dl><div><dt>Course</dt><dd>DSAN 5400: Computational Linguistics with Advanced Python</dd></div><div><dt>School</dt><dd>Georgetown University</dd></div><div><dt>When</dt><dd>Spring 2025</dd></div><div><dt>Team</dt><dd>Team of 3</dd></div><div><dt>Tools</dt><dd><div class="lh-tools"><span class="lh-tool">Python</span><span class="lh-tool">Web scraping</span><span class="lh-tool">OMDb API</span><span class="lh-tool">Gemini API</span><span class="lh-tool">Cosine similarity</span><span class="lh-tool">Gradio</span></div></dd></div><div><dt>Materials</dt><dd>Presentation, Code on GitHub</dd></div></dl></div></div><section class="lh-viewer" data-lh-viewer="" data-thumb="thumb.jpg"><div class="lh-viewer-bar"><div class="tabs"><button type="button" data-type="pdf" data-src="presentation.pdf" aria-pressed="false">Presentation</button></div><a data-open="" href="#" target="_blank" rel="noopener">Open in new tab ↗</a></div><div class="lh-stage"><img src="thumb.jpg" alt=""></div></section></div></div>
+
 
 
 <script id="quarto-html-after-body" type="application/javascript">
