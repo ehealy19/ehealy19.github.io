@@ -1,7 +1,7 @@
 ---
 title: "April Showers Bring May Delays"
 description: >-
-  Uses Bureau of Transportation Statistics on-time data for May 2023 to recommend when and
+  Uses the Bureau of Transportation Statistics on-time data for May 2023 to investigate the major contributors to airport delays and which airports and airlines are the main culprits of delays. The analysis was broken up into travel days, airlines, airports, and cancellations. The results were then synthesized into a recommendation of when and
   how to fly: the best days to travel, and which airports and airlines to avoid.
 categories: [Data Science]
 date: 2025-11-20
@@ -17,7 +17,6 @@ materials:
   - label: "Project site"
     url: https://ehealy.georgetown.domains/SQL/
     type: site
-review: true        # draft text: edit the description, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
