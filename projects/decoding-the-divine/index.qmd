@@ -1,10 +1,10 @@
 ---
 title: "Decoding the Divine: Predicting Religious Affiliation"
 description: >-
-  Compares a multi-layer perceptron, quadratic discriminant analysis and a transformer for
+  Compares clustering, a multi-layer perceptron, quadratic discriminant analysis and a transformer for
   classifying religious affiliation from Pew Research Center survey data. The tuned
   transformer performed best, at 94.9% test accuracy, though all models struggled with
-  smaller groups.
+  smaller religious groups.
 categories: [Data Science]
 date: 2025-04-29
 image: thumb.jpg
@@ -22,7 +22,6 @@ materials:
   - label: "Presentation"
     file: presentation.pdf
     type: pdf
-review: true        # draft text: edit the description, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
