@@ -2,7 +2,7 @@
 title: "An Empirical Review of Arrest Rates in the DMV Area"
 description: >-
   How have arrest rates in D.C., Maryland and Virginia changed over the past ten years?
-  The report covers time-series outlier detection, seasonality, arrest categorization,
+  The EDA focused report covers time-series outlier detection, seasonality, arrest categorization,
   geospatial analysis, and juvenile versus adult arrests with significance tests and
   transition matrices.
 categories: [Data Science]
@@ -22,7 +22,6 @@ materials:
   - label: "Presentation"
     file: presentation.pdf
     type: pdf
-review: true        # draft text: edit the description, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
