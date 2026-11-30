@@ -18,7 +18,6 @@ materials:
   - label: "Project site"
     file: site/index.html
     type: site
-review: true        # draft text: edit the description, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
