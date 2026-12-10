@@ -21,7 +21,6 @@ materials:
   - label: "Code on GitHub"
     url: https://github.com/ehealy19/Smart_Movie_Recommender
     type: code
-review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 ## Try it yourself

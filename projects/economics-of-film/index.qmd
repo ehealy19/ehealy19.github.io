@@ -21,7 +21,6 @@ materials:
   - label: "Poster"
     file: poster.pdf
     type: pdf
-review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
