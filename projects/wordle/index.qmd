@@ -24,6 +24,11 @@ materials:
   - label: "Java code"
     url: https://github.com/ehealy19/ehealy19.github.io/tree/main/projects/wordle/code
     type: code
+review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
+
+::: {.lh-finding}
+**What we built:** A fully playable Wordle in Java: six guesses at a random five-letter word, with input validation and color-coded feedback. The game is built on arrays, chosen because the board size is fixed and needs fast access with no insertions.
+:::

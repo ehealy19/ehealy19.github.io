@@ -10,12 +10,14 @@ image: thumb.jpg
 course: "Scholarship"
 school: "Georgetown University"
 term: "Spring 2025"
+team: "Solo"
 kind: "Website"
 tools: ["Data visualization"]
 materials:
   - label: "Project site"
     url: https://ehealy.georgetown.domains/Scholarship/home.html
     type: site
+review: true        # draft text: check the description and key finding, then delete this line
 ---
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
 
@@ -26,3 +28,7 @@ materials:
   <p>This project won me Georgetown's Returning Student Scholarship 2025, awarded to Data Science and Analytics students who show excellence in data visualization, technical proficiency, creative storytelling, and dedication to the program during their first year of study.</p>
 </aside>
 ```
+
+::: {.lh-finding}
+**Key finding:** Political motives led attacks on aid workers for most of the past two decades, but around 2021 economic motives overtook them for the first time in nearly 20 years, and incidental attacks rose sharply from 2021 to 2024. Politically motivated attacks are concentrated in Africa, the Middle East and the Pacific Islands.
+:::

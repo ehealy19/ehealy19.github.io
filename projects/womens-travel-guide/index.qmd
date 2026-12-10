@@ -12,12 +12,18 @@ course: "DSAN 5200"
 course-name: "Advanced Data Visualization"
 school: "Georgetown University"
 term: "Fall 2024"
+team: "Team of 4"
 kind: "Website"
 tools: ["Interactive visualization"]
 materials:
   - label: "Project site"
     file: site/index.html
     type: site
+review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
+
+::: {.lh-finding}
+**What we built:** An interactive guide that compares countries on women's economic empowerment, political empowerment, laws against violence and health, and lets users pick the metrics they care about to map the top 10. One pattern stands out: European countries lead most categories of laws protecting women from violence.
+:::

@@ -21,6 +21,11 @@ materials:
   - label: "Slides"
     file: slides.pdf
     type: pdf
+review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
+
+::: {.lh-finding}
+**Key finding:** On a walking map of Haverford's campus, Prim's algorithm found a spanning tree of 4,646 feet, compared with 6,048 feet for a tree built from repeated max-flow linear programs, which shows why dedicated spanning-tree algorithms beat general linear optimization for this problem.
+:::

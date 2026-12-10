@@ -9,12 +9,18 @@ course: "DSAN 5000"
 course-name: "Introduction to Data Science and Analytics"
 school: "Georgetown University"
 term: "Fall 2024"
+team: "Team of 2"
 kind: "Website"
 tools: ["Supervised learning", "Unsupervised learning", "Yelp data"]
 materials:
   - label: "Project site"
     url: https://ehealy.georgetown.domains/Yelp/
     type: site
+review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
+
+::: {.lh-finding}
+**Key finding:** Cuisine type, number of reviews and location were the strongest predictors of a restaurant's Yelp rating, while neighborhood median income had only a very weak, slightly negative correlation with ratings. A classifier separating high- from low-rated restaurants reached 70% accuracy but caught only 29% of the low-rated ones.
+:::

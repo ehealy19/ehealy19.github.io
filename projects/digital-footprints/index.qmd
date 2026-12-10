@@ -21,6 +21,11 @@ materials:
     file: presentation.pdf
     type: pdf
 featured: true      # shows on the home page under Recent work
+review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
+
+::: {.lh-finding}
+**Key finding:** Across five cities' subreddits from June 2023 to July 2024, Los Angeles had the most active users per capita and New York the fewest; sports and transportation posts drew the most engagement; Houston was the most positive and New York the most neutral; and political discussion grouped by communication style rather than by geography.
+:::

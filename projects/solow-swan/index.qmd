@@ -17,7 +17,10 @@ materials:
   - label: "Paper"
     file: paper.pdf
     type: pdf
-review: true        # draft text: edit the description, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
+
+::: {.lh-finding}
+**Key takeaway:** The paper derives the Solow-Swan model's differential equations and steady state, then connects it to post-WWII Germany and Japan: their rapid growth after losing much of their capital stock is an example of the model's "catch-up" growth, which is fast at first and slows as output nears its steady state.
+:::

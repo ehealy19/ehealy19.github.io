@@ -4,42 +4,14 @@
     "href": "projects/movie-recommender/index.html#try-it-yourself",
     "title": "Smart Movie Recommender",
     "section": "Try it yourself",
-    "text": "Try it yourself\nThe recommender runs as a small Gradio web app. You type in movies you like and it returns the five closest matches, ranked by cosine similarity.\n\nGet the code. Clone or download the GitHub repo.\nSet up Python. Activate a Python environment (the course used one named dsan5400).\nInstall the package. In src/, install the requirements and then the package itself (setup.py is inside smartmovierecommender):\ncd smartmovierecommender\npip install -r requirements.txt\ncd ..\npip install -e smartmovierecommender\nLaunch the app. Go to the project root (where app.py is) and run python app.py.\nOpen it in your browser. Click the local link printed in the terminal.\nGet recommendations. Enter a few movie titles and the app suggests five films to watch next.\n\nThe repo is a copy of the team’s DSAN 5400 project, kept for viewing."
+    "text": "Try it yourself\nThe recommender runs as a small Gradio web app. You type in movies you like and it returns the five closest matches, ranked by cosine similarity.\n\nGet the code. Clone or download the GitHub repo.\nSet up Python. Activate a Python environment (the course used one named dsan5400).\nInstall the package. In src/, install the requirements and then the package itself (setup.py is inside smartmovierecommender):\ncd smartmovierecommender\npip install -r requirements.txt\ncd ..\npip install -e smartmovierecommender\nLaunch the app. Go to the project root (where app.py is) and run python app.py.\nOpen it in your browser. Click the local link printed in the terminal.\nGet recommendations. Enter a few movie titles and the app suggests five films to watch next.\n\nThe repo is a copy of the team’s DSAN 5400 project, kept for viewing.\n\nWhat we built: A recommender over 5,285 IMDb movies that scores each film on 28 genres plus release year, runtime, age rating, IMDb rating and number of ratings, then uses cosine similarity to suggest the closest matches. The Gemini API handles user input and Gradio provides the interface."
   },
   {
-    "objectID": "resume.html#resume",
-    "href": "resume.html#resume",
-    "title": "Resume",
-    "section": "Resume",
-    "text": "Resume\nSee my skills linked to the projects behind them →"
-  },
-  {
-    "objectID": "projects.html#projects",
-    "href": "projects.html#projects",
-    "title": "Projects",
-    "section": "Projects",
-    "text": "Projects"
-  },
-  {
-    "objectID": "index.html#about",
-    "href": "index.html#about",
-    "title": "Lizzie Healy",
-    "section": "About",
-    "text": "About\n\n\nI earned a Master of Science in Data Science and Analytics from Georgetown University, after a B.A. in Quantitative Economics with a minor in Applied Mathematics from Haverford College.\nMy path to data science started in economics research. Working hands-on with an economics professor on women’s labor market outcomes, I realized the data work was the part I loved most, and I saw how much modern coding and machine learning methods could add to the field. That’s what brought me back to school.\nToday, I help make sure our data platforms are ready for analysts, and I work to make AI and Power BI understandable to everyone who uses them.\nBrowse my projects below, and feel free to reach out.\n\n\n  \n  emh201@georgetown.edu\n\n\n\n\n\n  \n    \n    Visit program ↗\n    Returning Student Scholar\n    \n      \n      M.S.Georgetown UniversityData Science and Analytics\n    \n  \n  \n    \n    Visit department ↗\n    John B. Hurford Scholar\n    \n      \n      B.A.Haverford CollegeQuantitative Economics · Minor in Applied Mathematics"
-  },
-  {
-    "objectID": "index.html#experience",
-    "href": "index.html#experience",
-    "title": "Lizzie Healy",
-    "section": "Experience",
-    "text": "Experience\n\n\n\n\n\n\n\nJan 2026 – Present\n\n\nData Visualization Specialist I\n\nCencora · Conshohocken, PA\n\n\nWork directly with Power BI (Desktop and Service), Claude, VSCode, MCP servers, Confluence\nDevelop user assistance resources and learning materials to support enterprise-wide adoption of Copilot across M365 products\nSupport migration from Power BI Premium to Microsoft Fabric capacities SKUs and from SAP BOBJs to Power BI\n\n\n\n\n\n\n\n\nAugust 2025 – December 2025\n\n\nTeaching Assistant\n\nGeorgetown University · Washington, DC\n\n\nTA for DSAN 5100: Probabilistic Modeling and Statistical Computing\nGraded assignments and held office hours\n\n\n\n\n\n\n\n\nJune 2025 – August 2025\n\n\nData and Analytics Intern\n\nCencora · Conshohocken, PA\n\n\nWorked with the IT team responsible for ensuring seamless access, usability, and integrity of enterprise data for customers\nLed an initiative to evaluate the effectiveness of Copilot integration within Power BI to enhance end-user productivity\n\n\n\n\n\n\n\n\nDecember 2024 – December 2025\n\n\nLeadership Committee, Founding Member\n\nGeorgetown Women in Data · Washington, DC\n\n\nHelped lead an organization empowering women in data at Georgetown through career-focused events and women-centered gatherings\nLed all communication and member engagement, using Mailchimp and Canva\n\n\n\n\n\n\n\n\nAugust 2024 – May 2025\n\n\nAthletics Event Assistant\n\nGeorgetown University · Washington, DC\n\n\nSupported operations for five collegiate athletic teams, including event setup, scorekeeping, and statistics"
-  },
-  {
-    "objectID": "index.html#recent-work",
-    "href": "index.html#recent-work",
-    "title": "Lizzie Healy",
-    "section": "Recent work",
-    "text": "Recent work\nAll projects →"
+    "objectID": "about-site.html#about-this-site",
+    "href": "about-site.html#about-this-site",
+    "title": "About this site",
+    "section": "About this site",
+    "text": "About this site\n\nBuilt with: Quarto, with custom HTML, CSS and JavaScript, hosted on GitHub Pages. The source is on GitHub.\nBuilt with AI: I designed and coded the site with help from Claude, Anthropic’s AI assistant. Claude helped with the layout, the design prototype, the code, and first drafts of the project summaries.\nMy part: All the projects are my own work. I chose the structure and design, reviewed every change, and edited all of the text.\nI work on bringing AI into business intelligence workflows, so building this site with an AI collaborator was a deliberate choice: it’s how I like to work."
   },
   {
     "objectID": "skills.html#skills-coursework",
@@ -56,10 +28,38 @@
     "text": "Coursework\n\nGeorgetown UniversityM.S., Data Science and Analytics\nDSAN 5000Introduction to Data Science and AnalyticsFood for Thought →\nDSAN 5100Probabilistic Modeling and Statistical ComputingDMV Arrests →\nDSAN 5200Advanced Data VisualizationWomen's Travel Guide →\nDSAN 5300Statistical Learning for AnalysisEconomics of Film →\nDSAN 5400Computational Linguistics with Advanced PythonMovie Recommender →\nDSAN 5550Data Science & Climate ChangeGreener Pastures →\nDSAN 5650Causal Inference for Computational Social ScienceLeading Ladies →\nDSAN 6000Big Data and Cloud ComputingDigital Footprints →\nDSAN 6300Database Systems and SQLMay Delays →\nDSAN 6600Neural Networks & Advanced Deep LearningDecoding the Divine →\nR and Python Data Analytics\n\nHaverford CollegeB.A., Economics · Minor in Applied Mathematics\nECON 203Statistical Methods in EconomicsEducation & Happiness →\nECON 304Intermediate EconometricsSalaries & Sports →\nECON 384Labor EconomicsAct 39 →\nECON 396Senior ThesisBehind the Box Office →\nMATH 210Linear OptimizationMinimum Spanning Trees →\nMATH 382Modeling & Differential EquationsCutting the Cheese →\nMATH B210Differential Equations · Bryn Mawr CollegeSolow-Swan →\nCOMP SCI 106Introduction to Data StructuresWordle →\nMacroeconomics and Microeconomics\nAnalysis\nLinear Algebra\nMultivariable Calculus\nScientific Computing"
   },
   {
-    "objectID": "about-site.html#about-this-site",
-    "href": "about-site.html#about-this-site",
-    "title": "About this site",
-    "section": "About this site",
-    "text": "About this site\n\nBuilt with: Quarto, with custom HTML, CSS and JavaScript, hosted on GitHub Pages. The source is on GitHub.\nBuilt with AI: I designed and coded the site with help from Claude, Anthropic’s AI assistant. Claude helped with the layout, the design prototype, the code, and first drafts of the project summaries.\nMy part: All the projects are my own work. I chose the structure and design, reviewed every change, and edited all of the text.\nI work on bringing AI into business intelligence workflows, so building this site with an AI collaborator was a deliberate choice: it’s how I like to work."
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Lizzie Healy",
+    "section": "About",
+    "text": "About\n\n\nI earned a Master of Science in Data Science and Analytics from Georgetown University, after a B.A. in Quantitative Economics with a minor in Applied Mathematics from Haverford College.\nMy path to data science started in economics research. Working hands-on with an economics professor on women’s labor market outcomes, I realized the data work was the part I loved most, and I saw how much modern coding and machine learning methods could add to the field. That’s what brought me back to school.\nToday, I help make sure our data platforms are ready for analysts, and I work to make AI and Power BI understandable to everyone who uses them.\nBrowse my projects below, and feel free to reach out.\n\n\n  \n  emh201@georgetown.edu\n\n\n\n\n\n  \n    \n    Visit program ↗\n    Returning Student Scholar\n    \n      \n      M.S.Georgetown UniversityData Science and Analytics\n    \n  \n  \n    \n    Visit department ↗\n    John B. Hurford Scholar\n    \n      \n      B.A.Haverford CollegeQuantitative Economics · Minor in Applied Mathematics"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Lizzie Healy",
+    "section": "Experience",
+    "text": "Experience\n\n\n\n\n\n\n\nJan 2026 – Present\n\n\nData Visualization Specialist I\n\nCencora · Conshohocken, PA\n\n\nUse VS Code, MCP servers and Claude to help users fix and build Power BI dashboards\nBuild user assistance resources and learning materials in Confluence to support enterprise-wide adoption of Copilot across M365 products\nSupport migration from Power BI Premium to Microsoft Fabric capacities SKUs and from SAP BOBJs to Power BI\n\n\n\n\n\n\n\n\nAugust 2025 – December 2025\n\n\nTeaching Assistant\n\nGeorgetown University · Washington, DC\n\n\nTA for DSAN 5100: Probabilistic Modeling and Statistical Computing\nGraded assignments and held office hours\n\n\n\n\n\n\n\n\nJune 2025 – August 2025\n\n\nData and Analytics Intern\n\nCencora · Conshohocken, PA\n\n\nWorked with the IT team responsible for ensuring seamless access, usability, and integrity of enterprise data for customers\nLed an initiative to evaluate the effectiveness of Copilot integration within Power BI to enhance end-user productivity\n\n\n\n\n\n\n\n\nDecember 2024 – December 2025\n\n\nLeadership Committee, Founding Member\n\nGeorgetown Women in Data · Washington, DC\n\n\nHelped lead an organization empowering women in data at Georgetown through career-focused events and women-centered gatherings\nLed all communication and member engagement, using Mailchimp and Canva\n\n\n\n\n\n\n\n\nAugust 2024 – May 2025\n\n\nAthletics Event Assistant\n\nGeorgetown University · Washington, DC\n\n\nSupported operations for five collegiate athletic teams, including event setup, scorekeeping, and statistics"
+  },
+  {
+    "objectID": "index.html#recent-work",
+    "href": "index.html#recent-work",
+    "title": "Lizzie Healy",
+    "section": "Recent work",
+    "text": "Recent work\nAll projects →"
+  },
+  {
+    "objectID": "projects.html#projects",
+    "href": "projects.html#projects",
+    "title": "Projects",
+    "section": "Projects",
+    "text": "Projects"
+  },
+  {
+    "objectID": "resume.html#resume",
+    "href": "resume.html#resume",
+    "title": "Resume",
+    "section": "Resume",
+    "text": "Resume\nSee my skills linked to the projects behind them →"
   }
 ]

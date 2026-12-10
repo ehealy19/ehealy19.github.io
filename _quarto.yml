@@ -7,6 +7,7 @@ project:
     - skills.qmd
     - resume.qmd
     - about-site.qmd
+    - 404.qmd
     - projects/*/index.qmd  # one page per project
   resources:                # files copied into docs/ as-is
     - .nojekyll

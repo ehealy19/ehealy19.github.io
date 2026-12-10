@@ -17,6 +17,11 @@ materials:
   - label: "Project site"
     url: https://ehealy.georgetown.domains/SQL/
     type: site
+review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
+
+::: {.lh-finding}
+**Key finding:** In May 2023, Saturday and Sunday were the least busy days to fly and May 23 to 27 the busiest. American Airlines, Allegiant Air and JetBlue had the longest single departure delays, and Lehigh Valley International had the worst average departure delay of any airport, at over 2 hours.
+:::

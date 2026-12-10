@@ -30,8 +30,13 @@ materials:
     url: https://github.com/benevolentbandwidth/delivery-optimizer
     type: code
 featured: true      # shows on the home page under Recent work
+review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
 
 **Now an open-source tool.** [The Benevolent Bandwidth Foundation](https://benevolentbandwidth.org/) selected this project to be fully prototyped and open-sourced as the [Delivery Optimizer](https://delivery-optimizer--b2-delivery-optimizer.us-east4.hosted.app/), which lets small businesses upload their delivery addresses and get back an efficient route. The code is on [GitHub](https://github.com/benevolentbandwidth/delivery-optimizer), and there's a write-up on [Medium](https://medium.com/@kkovalenko_86987/b0af9a0133ef).
+
+::: {.lh-finding}
+**Key finding:** Compared with the florist's manual Mother's Day routes, VROOM-optimized routes saved 89 minutes, 66.8 miles, 4 delivery trips and $512.36, while cutting carbon emissions.
+:::

@@ -138,8 +138,8 @@ Jan 2026 – Present
 Cencora · Conshohocken, PA
 :::
 
-- Work directly with Power BI (Desktop and Service), Claude, VSCode, MCP servers, Confluence
-- Develop user assistance resources and learning materials to support enterprise-wide adoption of Copilot across M365 products
+- Use VS Code, MCP servers and Claude to help users fix and build Power BI dashboards
+- Build user assistance resources and learning materials in Confluence to support enterprise-wide adoption of Copilot across M365 products
 - Support migration from Power BI Premium to Microsoft Fabric capacities SKUs and from SAP BOBJs to Power BI
 :::
 

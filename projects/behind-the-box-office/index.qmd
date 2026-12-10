@@ -19,6 +19,11 @@ materials:
   - label: "Thesis"
     file: thesis.pdf
     type: pdf
+review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
+
+::: {.lh-finding}
+**Key finding:** A director's past box-office success predicts a film's domestic gross (a 1% increase in prior gross goes with about 0.03% more), while past awards predict IMDb rating instead. A director's working history mattered more: films by first-time directors earned about 46% less, films by female directors about 43% less, and films reuniting a director with a cast member 45 to 50% more.
+:::

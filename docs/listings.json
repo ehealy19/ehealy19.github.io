@@ -1,6 +1,6 @@
 [
   {
-    "listing": "/projects.html",
+    "listing": "/index.html",
     "items": [
       "/projects/greener-pastures/index.html",
       "/projects/digital-footprints/index.html",
@@ -24,7 +24,7 @@
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/projects.html",
     "items": [
       "/projects/greener-pastures/index.html",
       "/projects/digital-footprints/index.html",

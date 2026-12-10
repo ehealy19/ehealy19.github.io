@@ -296,3 +296,13 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.12; t
 /* Availability line in the hero */
 .lh-avail { display: inline-flex; align-items: center; gap: 9px; margin: -6px 0 18px; font: 500 13.5px/1.3 var(--mono); color: var(--ink); background: #E3F0EC; border: 1px solid #BFDCD4; border-radius: 999px; padding: 7px 13px; }
 .lh-avail .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(29,117,102,.2); flex: none; }
+
+/* 404 page */
+.lh-404 { border-bottom: 0; }
+.lh-404 .lh-wrap { grid-template-columns: 1fr; min-height: 62vh; }
+.lh-404 h1 { font-size: clamp(38px, 5.6vw, 64px); max-width: 16ch; }
+
+/* Key finding callout on project pages (written below the front matter in each projects/<name>/index.qmd) */
+.lh-finding { margin: 18px 0 4px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--c, var(--accent)); border-radius: 10px; font-size: 16.5px; line-height: 1.55; }
+.lh-finding p { margin: 0; }
+.lh-finding strong { font-family: var(--mono); font-size: 12.5px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--c, var(--accent)); margin-right: 6px; }

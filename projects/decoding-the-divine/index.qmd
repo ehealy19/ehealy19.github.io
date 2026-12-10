@@ -22,6 +22,11 @@ materials:
   - label: "Presentation"
     file: presentation.pdf
     type: pdf
+review: true        # draft text: check the description and key finding, then delete this line
 ---
 
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
+
+::: {.lh-finding}
+**Key finding:** A transformer predicted religious affiliation with 94.9% test accuracy (weighted F1 0.93), well ahead of a multi-layer perceptron (68.0%) and quadratic discriminant analysis (67%). All three models struggled with smaller religious groups (macro F1 0.56 for the transformer).
+:::
