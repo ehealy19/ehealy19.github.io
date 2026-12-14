@@ -24,5 +24,5 @@ materials:
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
 
 ::: {.lh-finding}
-**Key finding:** A director's past box-office success predicts a film's domestic gross (a 1% increase in prior gross goes with about 0.03% more), while past awards predict IMDb rating instead. A director's working history mattered more: films by first-time directors earned about 46% less, films by female directors about 43% less, and films reuniting a director with a cast member 45 to 50% more.
+**Key finding:** A director's past box-office success predicts a film's domestic gross (each 1% increase goes with about 0.03% more), but past awards do not. Awards instead lift IMDb ratings, by about 0.02 to 0.03 points per award or nomination, while past gross has no effect on ratings. Films by first-time directors, former actors and female directors earned less at the box office; first-time directors, film-school graduates and industry veterans earned higher ratings, and older directors lower ones.
 :::

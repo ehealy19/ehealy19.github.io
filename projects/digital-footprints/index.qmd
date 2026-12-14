@@ -12,7 +12,7 @@ school: "Georgetown University"
 term: "Fall 2025"
 team: "Team of 4"
 kind: "Website"
-tools: ["PySpark", "AWS", "NLP", "Sentiment analysis"]
+tools: ["PySpark", "AWS", "NLP", "Sentiment analysis", "Seaborn"]
 materials:
   - label: "Project site"
     file: site/index.html
@@ -26,5 +26,5 @@ featured: true      # shows on the home page under Recent work
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
 
 ::: {.lh-finding}
-**Key finding:** Across five cities' subreddits from June 2023 to July 2024, Los Angeles had the most active users per capita and New York the fewest; sports and transportation posts drew the most engagement; Houston was the most positive and New York the most neutral; and political discussion grouped by communication style rather than by geography.
+**Key finding:** Each of the five cities left its own digital footprint, shaped by local place names, institutional vocabulary, tone and conversational style. Los Angeles had the most active users per capita and New York the fewest; sports and transportation posts drew the most engagement; Houston was the most positive and New York the most neutral; and political discussion grouped by how people talk, not where they live.
 :::

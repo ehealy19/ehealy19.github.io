@@ -23,5 +23,5 @@ materials:
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
 
 ::: {.lh-finding}
-**Key finding:** Using World Values Survey data, the study found no significant relationship between education level and happiness, even after controlling for other factors.
+**Key finding:** More education didn't make Americans measurably happier. Across thousands of World Values Survey respondents, the relationship stayed insignificant under every control and subgroup we tested.
 :::

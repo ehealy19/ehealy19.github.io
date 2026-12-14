@@ -33,7 +33,7 @@ title: "Skills & Coursework"
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Minimum Spanning Trees|projects/minimum-spanning-trees/index.html" data-p="minimum-spanning-trees">NumPy<span class="n">1</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="May Delays|projects/may-delays/index.html" data-p="may-delays">Matplotlib<span class="n">1</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Decoding the Divine|projects/decoding-the-divine/index.html;Leading Ladies|projects/leading-ladies/index.html" data-p="decoding-the-divine leading-ladies">scikit-learn<span class="n">2</span></button>
-<span class="lh-skill plain">PyTorch</span>
+<button type="button" class="lh-skill" aria-pressed="false" data-used="Decoding the Divine|projects/decoding-the-divine/index.html" data-p="decoding-the-divine">PyTorch<span class="n">1</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Decoding the Divine|projects/decoding-the-divine/index.html" data-p="decoding-the-divine">Keras<span class="n">1</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Decoding the Divine|projects/decoding-the-divine/index.html" data-p="decoding-the-divine">TensorFlow<span class="n">1</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Digital Footprints (topic graphs)|projects/digital-footprints/site/nlp.html#topic-modeling;Decoding the Divine|projects/decoding-the-divine/index.html" data-p="digital-footprints decoding-the-divine">Seaborn<span class="n">2</span></button>

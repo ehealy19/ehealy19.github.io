@@ -21,5 +21,5 @@ materials:
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
 
 ::: {.lh-finding}
-**Key finding:** Cuisine type, number of reviews and location were the strongest predictors of a restaurant's Yelp rating, while neighborhood median income had only a very weak, slightly negative correlation with ratings. A classifier separating high- from low-rated restaurants reached 70% accuracy but caught only 29% of the low-rated ones.
+**Key finding:** Higher-income DC neighborhoods did not have better-rated restaurants; the link between median income and Yelp rating was very weak and slightly negative. Cuisine, review count and location were the strongest predictors.
 :::

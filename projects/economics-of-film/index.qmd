@@ -13,7 +13,7 @@ school: "Georgetown University"
 term: "Spring 2025"
 team: "Team of 4"
 kind: "Report + poster"
-tools: ["XGBoost", "Regression", "OMDb API"]
+tools: ["XGBoost", "Regression", "OMDb API", "pandas"]
 materials:
   - label: "Report"
     file: report.pdf
