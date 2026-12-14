@@ -20,6 +20,9 @@ materials:
   - label: "Presentation"
     file: presentation.pdf
     type: pdf
+  - label: "Code on GitHub"
+    url: https://github.com/ehealy19/Digital_Footprints
+    type: code
 featured: true      # shows on the home page under Recent work
 ---
 
