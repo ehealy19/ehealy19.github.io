@@ -140,7 +140,7 @@ Cencora · Conshohocken, PA
 
 - Use VS Code, MCP servers and Claude to help users fix and build Power BI dashboards
 - Build user assistance resources and learning materials in Confluence to support enterprise-wide adoption of Copilot across M365 products
-- Support migration from Power BI Premium to Microsoft Fabric capacities SKUs and from SAP BOBJs to Power BI
+- Support migration from Power BI Premium to Microsoft Fabric capacity SKUs and from SAP BusinessObjects to Power BI
 :::
 
 ::: {.lh-job tabindex="0"}
@@ -149,7 +149,7 @@ Cencora · Conshohocken, PA
 :::
 
 ::: {.lh-when}
-August 2025 – December 2025
+Aug 2025 – Dec 2025
 :::
 
 ### Teaching Assistant
@@ -168,7 +168,7 @@ Georgetown University · Washington, DC
 :::
 
 ::: {.lh-when}
-June 2025 – August 2025
+Jun 2025 – Aug 2025
 :::
 
 ### Data and Analytics Intern
@@ -187,10 +187,10 @@ Cencora · Conshohocken, PA
 :::
 
 ::: {.lh-when}
-December 2024 – December 2025
+Dec 2024 – Dec 2025
 :::
 
-### Leadership Committee, Founding Member
+### Founding Member, Leadership Committee & Communications Council
 
 ::: {.lh-org}
 Georgetown Women in Data · Washington, DC
@@ -206,7 +206,7 @@ Georgetown Women in Data · Washington, DC
 :::
 
 ::: {.lh-when}
-August 2024 – May 2025
+Aug 2024 – May 2025
 :::
 
 ### Athletics Event Assistant

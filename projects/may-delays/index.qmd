@@ -22,5 +22,5 @@ materials:
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
 
 ::: {.lh-finding}
-**Key finding:** The findings became a practical guide to dodging delays: fly on weekends, avoid the week before Memorial Day, and skip Lehigh Valley International, where average departure delays topped 2 hours.
+**Key finding:** A practical guide to dodging delays: fly on weekends, avoid the week before Memorial Day, and skip Lehigh Valley International, where average departure delays topped 2 hours.
 :::

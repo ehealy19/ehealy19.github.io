@@ -9,7 +9,7 @@ categories: [Economics]
 date: 2024-05-01
 image: thumb.jpg
 course: "ECON 396"
-course-name: "Senior Thesis, Haverford College"
+course-name: "Senior Thesis"
 school: "Haverford College"
 term: "Spring 2024"
 team: "Solo"

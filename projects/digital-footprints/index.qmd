@@ -1,7 +1,7 @@
 ---
 title: "Digital Footprints: What Subreddits Reveal about City-Level Diversity"
 description: >-
-  A big-data analysis of Reddit comments and submissions from city subreddits (New York, Philadelphia, Los Angeles, Chicago, and Houston) from June 2023 to July 2024. The comments were used to examine the specific language and syntatic identity of a city through
+  A big-data analysis of Reddit comments and submissions from city subreddits (New York, Philadelphia, Los Angeles, Chicago, and Houston) from June 2023 to July 2024. The comments were used to examine the specific language and syntactic identity of a city through
   topic, vulgarity, dialect, sentiment, and engagement analysis. The work was concluded with post-generation to determine if a character-based LSTM could consolidate the city-patterns and generate posts that sounded reasonably similar to posts within a specific subreddit.
 categories: [Data Science]
 date: 2025-12-05

@@ -24,7 +24,7 @@ materials:
 <aside class="lh-award">
   <span class="lh-award-tag">Award winner</span>
   <h2>Returning Student Scholarship, Georgetown University</h2>
-  <p>This project won me Georgetown's Returning Student Scholarship 2025, awarded to Data Science and Analytics students who show excellence in data visualization, technical proficiency, creative storytelling, and dedication to the program during their first year of study.</p>
+  <p>This project earned Georgetown's 2025 Returning Student Scholarship, awarded to Data Science and Analytics students who show excellence in data visualization, technical proficiency, creative storytelling, and dedication to the program during their first year of study.</p>
 </aside>
 ```
 

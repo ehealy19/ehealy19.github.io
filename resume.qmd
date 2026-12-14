@@ -47,7 +47,7 @@ aliases:
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Wordle|projects/wordle/index.html" data-p="wordle">Java<span class="n">1</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Cutting the Cheese|projects/cutting-the-cheese/index.html" data-p="cutting-the-cheese">MATLAB<span class="n">1</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Salaries &amp; Sports|projects/salaries-and-sports/index.html;Education &amp; Happiness|projects/education-happiness/index.html" data-p="salaries-and-sports education-happiness">Stata<span class="n">2</span></button>
-<span class="lh-skill plain">LaTeX</span>
+<button type="button" class="lh-skill" aria-pressed="false" data-used="Greener Pastures (paper)|projects/greener-pastures/paper.pdf" data-p="greener-pastures">LaTeX<span class="n">1</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="This website|https://github.com/ehealy19/ehealy19.github.io" data-p="">HTML<span class="n">1</span></button>
 <span class="lh-skill plain">OOP</span>
 </div></div>

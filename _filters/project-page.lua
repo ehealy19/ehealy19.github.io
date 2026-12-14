@@ -62,6 +62,8 @@ function Pandoc(doc)
   for i, mat in ipairs(list(m.materials)) do
     local label = s(mat.label) or "File"
     local href = s(mat.file) or s(mat.url) or "#"
+    -- Quarto reads YAML values as Markdown and turns "--" into an en dash; undo that in links
+    href = href:gsub("\u{2013}", "--")
     local mtype = s(mat.type) or "link"
     local cls = (i == 1) and "lh-btn primary" or "lh-btn"
     local text, tag

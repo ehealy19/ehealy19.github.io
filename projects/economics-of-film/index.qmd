@@ -2,7 +2,7 @@
 title: "The Economics of Film: Film Releases and Stock Market Trends"
 description: >-
   Examines the two-way link between film releases and the stock market, joining S&P 500
-  stock data with IMDb film data from the OMDb API. Uses regression analysis, feature selection, and predictive modeling to examine both directions of inflence: how stock strends relate to box office revenues and whether movie features can predict stock market movements. Classifiers could not predict stock moves from film features, while XGBoost reached an R² of 0.76 predicting stock changes from
+  stock data with IMDb film data from the OMDb API. Uses regression analysis, feature selection, and predictive modeling to study both directions of influence: how stock trends relate to box office revenues and whether movie features can predict stock market movements. Classifiers could not predict stock moves from film features, while XGBoost reached an R² of 0.76 predicting stock changes from
   selected features.
 categories: [Data Science]
 date: 2025-04-30
