@@ -11,7 +11,7 @@ course: "MATH 210"
 course-name: "Linear Optimization"
 school: "Haverford College"
 term: "Spring 2023"
-team: "With Mitali Kessinger"
+team: "Team of 2"
 kind: "Paper + slides"
 tools: ["Prim's algorithm", "Graph theory"]
 materials:

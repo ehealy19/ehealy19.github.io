@@ -12,7 +12,7 @@ school: "Georgetown University"
 term: "Summer 2025"
 team: "Solo"
 kind: "Website"
-tools: ["Propensity score matching", "Sentiment analysis", "Causal inference", "pandas"]
+tools: ["Propensity score weighting", "Sentiment analysis", "Causal inference", "pandas"]
 materials:
   - label: "Project site"
     file: site/index.html
