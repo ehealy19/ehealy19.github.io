@@ -123,7 +123,7 @@ Browse my projects below, and feel free to reach out.
 
 <!-- EDIT: the timeline. Copy a whole ::: {.lh-job tabindex="0"} block (including its .lh-tl-node logo) to add a role, newest first. Bullets show on hover. -->
 ::: {.lh-tl}
-::: {.lh-job tabindex="0"}
+::: {#cencora-current .lh-job tabindex="0"}
 ::: {.lh-tl-node}
 <img src="assets/cencora-icon.jpg" alt="Cencora">
 :::
@@ -162,7 +162,7 @@ Georgetown University · Washington, DC
 - Graded assignments and held office hours
 :::
 
-::: {.lh-job tabindex="0"}
+::: {#cencora-intern .lh-job tabindex="0"}
 ::: {.lh-tl-node}
 <img src="assets/cencora-icon.jpg" alt="Cencora">
 :::

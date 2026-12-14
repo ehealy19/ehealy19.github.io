@@ -53,9 +53,9 @@ title: "Skills & Coursework"
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Aid Workers|projects/aid-workers/index.html;Digital Footprints|projects/digital-footprints/index.html;Food for Thought|projects/food-for-thought/index.html;Leading Ladies|projects/leading-ladies/index.html;May Delays|projects/may-delays/index.html;Women&#x27;s Travel Guide|projects/womens-travel-guide/index.html;This website|https://github.com/ehealy19/ehealy19.github.io" data-p="aid-workers digital-footprints food-for-thought leading-ladies may-delays womens-travel-guide">Quarto<span class="n">7</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Greener Pastures|projects/greener-pastures/index.html;Salaries &amp; Sports|projects/salaries-and-sports/index.html" data-p="greener-pastures salaries-and-sports">Excel<span class="n">2</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Movie Recommender|projects/movie-recommender/index.html" data-p="movie-recommender">Gemini API<span class="n">1</span></button>
-<span class="lh-skill plain">Databricks</span>
-<span class="lh-skill plain">Qlik Sense</span>
-<span class="lh-skill plain">Qualtrics</span>
+<button type="button" class="lh-skill" aria-pressed="false" data-used="Cencora (current role)|index.html#cencora-current" data-p="">Databricks<span class="n">1</span></button>
+<button type="button" class="lh-skill" aria-pressed="false" data-used="Cencora (internship)|index.html#cencora-intern" data-p="">Qlik Sense<span class="n">1</span></button>
+<button type="button" class="lh-skill" aria-pressed="false" data-used="Research Assistant, Haverford (resume)|resume.html" data-p="">Qualtrics<span class="n">1</span></button>
 <button type="button" class="lh-skill" aria-pressed="false" data-used="Georgetown Women in Data Instagram|https://www.instagram.com/georgetown_women_in_data/" data-p="">Canva<span class="n">1</span></button>
 </div></div>
 <div class="lh-skill-group"><h3>Methods</h3><div class="lh-skill-chips">

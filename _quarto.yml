@@ -4,7 +4,6 @@ project:
   render:
     - index.qmd
     - projects.qmd
-    - skills.qmd
     - resume.qmd
     - about-site.qmd
     - 404.qmd
@@ -37,9 +36,7 @@ website:
         href: index.qmd
       - text: Projects
         href: projects.qmd
-      - text: Skills
-        href: skills.qmd
-      - text: Resume
+      - text: Resume & Skills
         href: resume.qmd
   page-footer:
     left: "© 2026 Lizzie Healy"

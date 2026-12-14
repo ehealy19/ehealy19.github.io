@@ -17,7 +17,6 @@ pagetitle: "Page not found · Lizzie Healy"
       <div class="lh-cta">
         <a class="lh-btn primary" href="/index.html">Home</a>
         <a class="lh-btn" href="/projects.html">Projects</a>
-        <a class="lh-btn" href="/skills.html">Skills</a>
         <a class="lh-btn" href="/resume.html">Resume</a>
       </div>
     </div>
