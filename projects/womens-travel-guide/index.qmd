@@ -2,7 +2,7 @@
 title: "Women's Travel Guide: Global Perspectives on the Wellbeing of Women"
 description: >-
   An interactive visualization site comparing countries on women's economic empowerment,
-  political empowerment, health and safety, written for women who travel or relocate.
+  political empowerment, and health and safety, written for women who travel or relocate.
   Includes a radar chart ranking countries on labor-force participation, paid maternity
   leave and education.
 categories: [Data Science]
@@ -24,5 +24,5 @@ materials:
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
 
 ::: {.lh-finding}
-**What we built:** An interactive guide that compares countries on women's economic empowerment, political empowerment, laws against violence and health, and lets users pick the metrics they care about to map the top 10. One pattern stands out: European countries lead most categories of laws protecting women from violence.
+**What we built:** An interactive guide that compares countries on women's economic empowerment, political empowerment, laws against violence, and health, and lets users pick the metrics they care about to map the top 10. One pattern stands out: European countries lead most categories of laws protecting women from violence.
 :::

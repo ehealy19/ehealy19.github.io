@@ -2,7 +2,7 @@
 title: "Cutting the Cheese: Simulating Infectious Disease Spread with Fiction"
 description: >-
   Models the "cheese touch" from Diary of a Wimpy Kid as a modified SIR epidemic, with
-  touch-based transmission, a time-limited infection and crossed fingers as immunity.
+  touch-based transmission, a time-limited infection, and crossed fingers as immunity.
   Several model versions are simulated in MATLAB and compared on R₀.
 categories: [Mathematics]
 date: 2023-12-01

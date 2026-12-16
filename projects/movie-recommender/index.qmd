@@ -1,7 +1,7 @@
 ---
 title: "Smart Movie Recommender"
 description: >-
-  A movie recommender built in four steps: scraping IMDb and querying Gemini for data,
+  A movie recommender built in four steps: scraping IMDb with the OMDb API and scoring each film's genres with Gemini,
   cleaning and normalizing features, computing cosine similarity between films, and an
   interface that turns a user's input into suggestions.
 categories: [Data Science]
@@ -45,5 +45,5 @@ The recommender runs as a small Gradio web app. You type in movies you like and 
 The repo is a copy of the team's DSAN 5400 project, kept for viewing.
 
 ::: {.lh-finding}
-**What we built:** A recommender over 5,285 IMDb movies that scores each film on 28 genres plus release year, runtime, age rating, IMDb rating and number of ratings, then uses cosine similarity to suggest the closest matches. The Gemini API handles user input and Gradio provides the interface.
+**What we built:** A recommender over 5,285 IMDb movies that scores each film on 28 genres plus release year, runtime, age rating, IMDb rating, and number of ratings, then uses cosine similarity to suggest the closest matches. The Gemini API scored the genres, and Gradio provides the interface.
 :::

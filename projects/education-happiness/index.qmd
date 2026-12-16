@@ -2,7 +2,7 @@
 title: "Higher Education and Overall Happiness"
 description: >-
   Tests whether education level relates to happiness using World Values Survey data, split
-  by income, marital status, age and health. Contrary to the team's hypothesis, no
+  by income, marital status, age, and health. Contrary to the team's hypothesis, no
   significant relationship appeared.
 categories: [Economics]
 date: 2021-12-09

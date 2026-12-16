@@ -5,7 +5,7 @@ description: >-
   Using real data, I performed a case study of a small-business florist shop on a large delivery day (Mother’s Day 2025).
   I compared the shop's manual routes with routes algorithmically optimized by VROOM and OSRM.
   The optimized plan was estimated to save 89 minutes, 66.8 miles, 4 delivery
-  trips and $512.36, and 73.62 pdCO2eq (pounds of carbon dioxide equivalent).
+  trips, $512.36, and 73.62 pdCO2eq (pounds of carbon dioxide equivalent).
 categories: [Data Science]
 date: 2025-12-10
 image: thumb.jpg
@@ -37,5 +37,5 @@ featured: true      # shows on the home page under Recent work
 **Now an open-source tool.** [The Benevolent Bandwidth Foundation](https://benevolentbandwidth.org/) selected this project to be fully prototyped and open-sourced as the [Delivery Optimizer](https://delivery-optimizer--b2-delivery-optimizer.us-east4.hosted.app/), which lets small businesses upload their delivery addresses and get back an efficient route. The code is on [GitHub](https://github.com/benevolentbandwidth/delivery-optimizer), and there's a write-up on [Medium](https://medium.com/@kkovalenko_86987/b0af9a0133ef).
 
 ::: {.lh-finding}
-**Key finding:** Compared with the florist's manual Mother's Day routes, VROOM-optimized routes saved 89 minutes, 66.8 miles, 4 delivery trips and $512.36, while cutting carbon emissions.
+**Key finding:** Compared with the florist's manual Mother's Day routes, VROOM-optimized routes saved 89 minutes, 66.8 miles, 4 delivery trips, and $512.36, while cutting carbon emissions.
 :::

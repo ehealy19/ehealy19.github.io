@@ -1,7 +1,7 @@
 ---
-title: "Food for Thought: DC's Food Gap and Yelp Ratings"
+title: "Food for Thought: D.C.'s Food Gap and Yelp Ratings"
 description: >-
-  Investigates DC's socioeconomic food gap through Yelp data. It asks which features drive high ratings, whether higher-income neighborhoods have better-rated restaurants, whether certain restaurant types are more likely to be highly rated, whether pricing affects ratings, and whether a restaurant's rating can be predicted from its features.
+  Investigates D.C.'s socioeconomic food gap through Yelp data. It asks which features drive high ratings, whether higher-income neighborhoods have better-rated restaurants, whether certain restaurant types are more likely to be highly rated, whether pricing affects ratings, and whether a restaurant's rating can be predicted from its features.
 categories: [Data Science]
 date: 2024-12-05
 image: thumb.jpg
@@ -21,5 +21,5 @@ materials:
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
 
 ::: {.lh-finding}
-**Key finding:** Higher-income DC neighborhoods did not have better-rated restaurants; the link between median income and Yelp rating was very weak and slightly negative. Cuisine, review count and location were the strongest predictors.
+**Key finding:** Higher-income D.C. neighborhoods did not have better-rated restaurants; the link between median income and Yelp rating was very weak and slightly negative. Cuisine, review count, and location were the strongest predictors.
 :::

@@ -22,7 +22,7 @@ project:
 website:
   title: "Lizzie Healy"
   site-url: https://ehealy19.github.io
-  description: "Data science, economics and applied math projects by Lizzie Healy."
+  description: "Data science, economics, and applied math projects by Lizzie Healy."
   favicon: assets/logo.svg          # browser-tab icon
   image: assets/social-card.png     # default link-preview image (1200 x 630); project pages use their own thumb.jpg
   open-graph: true                  # link previews on LinkedIn, Slack, iMessage, etc.

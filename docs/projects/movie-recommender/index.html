@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="dcterms.date" content="2025-05-01">
-<meta name="description" content="A movie recommender built in four steps: scraping IMDb and querying Gemini for data, cleaning and normalizing features, computing cosine similarity between films, and an interface that turns a user’s input into suggestions.">
+<meta name="description" content="A movie recommender built in four steps: scraping IMDb with the OMDb API and scoring each film’s genres with Gemini, cleaning and normalizing features, computing cosine similarity between films, and an interface that turns a user’s input into suggestions.">
 
 <title>Smart Movie Recommender – Lizzie Healy</title>
 <style>
@@ -113,11 +113,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <link rel="stylesheet" href="../../styles.css">
 <meta property="og:title" content="Smart Movie Recommender – Lizzie Healy">
-<meta property="og:description" content="A movie recommender built in four steps: scraping IMDb and querying Gemini for data, cleaning and normalizing features, computing cosine similarity between films, and an interface that turns a user’s input into suggestions.">
+<meta property="og:description" content="A movie recommender built in four steps: scraping IMDb with the OMDb API and scoring each film’s genres with Gemini, cleaning and normalizing features, computing cosine similarity between films, and an interface that turns a user’s input into suggestions.">
 <meta property="og:image" content="https://ehealy19.github.io/projects/movie-recommender/thumb.jpg">
 <meta property="og:site_name" content="Lizzie Healy">
 <meta name="twitter:title" content="Smart Movie Recommender – Lizzie Healy">
-<meta name="twitter:description" content="A movie recommender built in four steps: scraping IMDb and querying Gemini for data, cleaning and normalizing features, computing cosine similarity between films, and an interface that turns a user’s input into suggestions.">
+<meta name="twitter:description" content="A movie recommender built in four steps: scraping IMDb with the OMDb API and scoring each film’s genres with Gemini, cleaning and normalizing features, computing cosine similarity between films, and an interface that turns a user’s input into suggestions.">
 <meta name="twitter:image" content="https://ehealy19.github.io/projects/movie-recommender/thumb.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -176,7 +176,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <div class="lh-block"><div class="lh-wrap lh-project" style="--c: var(--ds)"><a class="lh-back" href="../../projects.html">← All projects</a><div class="lh-detail"><div><div class="lh-meta" style="justify-content:flex-start;gap:14px"><span class="subj">Data Science</span><span>DSAN 5400 · Spring 2025</span></div><h1>Smart Movie Recommender</h1><div class="lh-lead">
-<p>A movie recommender built in four steps: scraping IMDb and querying Gemini for data, cleaning and normalizing features, computing cosine similarity between films, and an interface that turns a user’s input into suggestions.</p>
+<p>A movie recommender built in four steps: scraping IMDb with the OMDb API and scoring each film’s genres with Gemini, cleaning and normalizing features, computing cosine similarity between films, and an interface that turns a user’s input into suggestions.</p>
 <section id="try-it-yourself" class="level2">
 <h2 data-anchor-id="try-it-yourself">Try it yourself</h2>
 <p>The recommender runs as a small Gradio web app. You type in movies you like and it returns the five closest matches, ranked by cosine similarity.</p>
@@ -194,7 +194,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </ol>
 <p>The repo is a copy of the team’s DSAN 5400 project, kept for viewing.</p>
 <div class="lh-finding">
-<p><strong>What we built:</strong> A recommender over 5,285 IMDb movies that scores each film on 28 genres plus release year, runtime, age rating, IMDb rating and number of ratings, then uses cosine similarity to suggest the closest matches. The Gemini API handles user input and Gradio provides the interface.</p>
+<p><strong>What we built:</strong> A recommender over 5,285 IMDb movies that scores each film on 28 genres plus release year, runtime, age rating, IMDb rating, and number of ratings, then uses cosine similarity to suggest the closest matches. The Gemini API scored the genres, and Gradio provides the interface.</p>
 </div>
 
 

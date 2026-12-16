@@ -95,7 +95,7 @@ Browse my projects below, and feel free to reach out.
     <span class="lh-spot-tag">From research to real tool</span>
     <h2 id="spot-title">Greener Pastures, now an open-source delivery tool</h2>
     <p>My Georgetown capstone asked whether smarter routing could make a small business greener. Using real Mother's Day 2025 delivery data from a Pennsylvania florist, I compared the shop's manual routes with routes optimized by VROOM and OSRM.</p>
-    <p><a href="https://benevolentbandwidth.org/" target="_blank" rel="noopener">The Benevolent Bandwidth Foundation</a>, which builds AI tools for nonprofits and NGOs, selected the project to be fully prototyped and open-sourced. The resulting Delivery Optimizer lets small businesses like florists and dry cleaners upload their delivery addresses and get back an efficient route, saving time, fuel and emissions.</p>
+    <p><a href="https://benevolentbandwidth.org/" target="_blank" rel="noopener">The Benevolent Bandwidth Foundation</a>, which builds AI tools for nonprofits and NGOs, selected the project to be fully prototyped and open-sourced. The resulting Delivery Optimizer lets small businesses like florists and dry cleaners upload their delivery addresses and get back an efficient route, saving time, fuel, and emissions.</p>
     <div class="lh-cta">
       <a class="lh-btn primary" href="https://delivery-optimizer--b2-delivery-optimizer.us-east4.hosted.app/" target="_blank" rel="noopener">Try the live tool ↗</a>
       <a class="lh-btn" href="https://github.com/benevolentbandwidth/delivery-optimizer" target="_blank" rel="noopener">Code on GitHub ↗</a>
@@ -138,7 +138,7 @@ Jan 2026 – Present
 Cencora · Conshohocken, PA
 :::
 
-- Use VS Code, MCP servers and Claude to help users fix and build Power BI dashboards
+- Use VS Code, MCP servers, and Claude to help users fix and build Power BI dashboards
 - Build user assistance resources and learning materials in Confluence to support enterprise-wide adoption of Copilot across M365 products
 - Support migration from Power BI Premium to Microsoft Fabric capacity SKUs and from SAP BusinessObjects to Power BI
 :::
@@ -155,7 +155,7 @@ Aug 2025 – Dec 2025
 ### Teaching Assistant
 
 ::: {.lh-org}
-Georgetown University · Washington, DC
+Georgetown University · Washington, D.C.
 :::
 
 - TA for DSAN 5100: Probabilistic Modeling and Statistical Computing
@@ -193,7 +193,7 @@ Dec 2024 – Dec 2025
 ### Founding Member, Leadership Committee & Communications Council
 
 ::: {.lh-org}
-Georgetown Women in Data · Washington, DC
+Georgetown Women in Data · Washington, D.C.
 :::
 
 - Helped lead an organization empowering women in data at Georgetown through career-focused events and women-centered gatherings
@@ -212,7 +212,7 @@ Aug 2024 – May 2025
 ### Athletics Event Assistant
 
 ::: {.lh-org}
-Georgetown University · Washington, DC
+Georgetown University · Washington, D.C.
 :::
 
 - Supported operations for five collegiate athletic teams, including event setup, scorekeeping, and statistics

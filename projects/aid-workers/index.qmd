@@ -29,5 +29,5 @@ materials:
 ```
 
 ::: {.lh-finding}
-**Key finding:** Political motives led attacks on aid workers for most of the past two decades, but around 2021 economic motives overtook them for the first time in nearly 20 years, and incidental attacks rose sharply from 2021 to 2024. Politically motivated attacks are concentrated in Africa, the Middle East and the Pacific Islands.
+**Key finding:** Political motives led attacks on aid workers for most of the past two decades, but around 2021 economic motives overtook them for the first time in nearly 20 years, and incidental attacks rose sharply from 2021 to 2024. Politically motivated attacks are concentrated in Africa, the Middle East, and the Pacific Islands.
 :::

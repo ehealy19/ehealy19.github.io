@@ -2,7 +2,7 @@
 title: "Behind the Box Office: Directorial Influence on Film Success"
 description: >-
   Estimates how a director's track record affects both box-office revenue and critical
-  acclaim for U.S. films released 2002 to 2016, using merged Kaggle, The Numbers and IMDb
+  acclaim for U.S. films released 2002 to 2016, using merged Kaggle, The Numbers, and IMDb
   data, OLS regression, film and director controls, and fixed effects for budget and
   director-actor collaborations.
 categories: [Economics]
@@ -24,5 +24,5 @@ materials:
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->
 
 ::: {.lh-finding}
-**Key finding:** A director's past box-office success predicts a film's domestic gross (each 1% increase goes with about 0.03% more), but past awards do not. Awards instead lift IMDb ratings, by about 0.02 to 0.03 points per award or nomination, while past gross has no effect on ratings. Films by first-time directors, former actors and female directors earned less at the box office; first-time directors, film-school graduates and industry veterans earned higher ratings, and older directors lower ones.
+**Key finding:** A director's past box-office success predicts a film's domestic gross (each 1% increase goes with about 0.03% more), but past awards do not. Awards instead lift IMDb ratings, by about 0.02 to 0.03 points per award or nomination, while past gross has no effect on ratings. Films by first-time directors, former actors, and female directors earned less at the box office; first-time directors, film-school graduates, and industry veterans earned higher ratings, and older directors lower ones.
 :::
