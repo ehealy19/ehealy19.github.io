@@ -142,12 +142,187 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="lh-block"><div class="lh-wrap lh-project" style="--c: var(--cs)"><a class="lh-back" href="../../projects.html">← All projects</a><div class="lh-detail"><div><div class="lh-meta" style="justify-content:flex-start;gap:14px"><span class="subj">Computer Science</span><span>CMSC 106 · Fall 2023</span></div><h1>Wordle in Java</h1><div class="lh-lead">
 <p>Recreates the New York Times Wordle game in Java: a Wordle class for game logic and guess feedback, a CSVReader for the word list, and ANSI color codes to show feedback in the terminal.</p>
+<section id="play-it" class="level2">
+<h2 data-anchor-id="play-it">Play it</h2>
+<p>A browser version of our Java game, ported to JavaScript. It uses the same 5,757-word list and the same rules: six guesses at a random five-letter word, and every guess must be a real word from the list. Type on your keyboard or tap the keys below.</p>
+<!-- Wordle web port: plain HTML/CSS/JS, no libraries. Loads the word list from code/wordlewords.csv. -->
+<style>
+.wd { --wd-ok: var(--accent, #1D7566); --wd-near: #9A6B12; --wd-no: #7A8C92;
+  margin: 18px 0 26px; padding: 22px 16px 18px; background: var(--surface, #fff); border: 1px solid var(--line, #D3DEDA);
+  border-radius: var(--radius, 10px); display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.wd-board { display: grid; grid-template-rows: repeat(6, 1fr); gap: 6px; }
+.wd-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.wd-row.shake { animation: wd-shake .4s; }
+@keyframes wd-shake { 20%,60% { transform: translateX(-6px); } 40%,80% { transform: translateX(6px); } }
+.wd-tile { width: min(54px, 13vw); height: min(54px, 13vw); display: grid; place-items: center;
+  border: 2px solid var(--line, #D3DEDA); border-radius: 6px; background: var(--surface, #fff);
+  font-family: var(--display, system-ui); font-weight: 700; font-size: min(26px, 6.5vw); text-transform: uppercase; color: var(--ink, #0E2A33); }
+.wd-tile.filled { border-color: var(--muted, #536A72); }
+.wd-tile.ok, .wd-tile.near, .wd-tile.no { color: #fff; border-color: transparent; }
+.wd-tile.ok { background: var(--wd-ok); } .wd-tile.near { background: var(--wd-near); } .wd-tile.no { background: var(--wd-no); }
+.wd-status { min-height: 1.5em; margin: 0; font-family: var(--mono, monospace); font-size: 14px; color: var(--ink, #0E2A33); text-align: center; }
+.wd-keys { display: flex; flex-direction: column; gap: 6px; width: 100%; max-width: 500px; }
+.wd-krow { display: flex; gap: 5px; justify-content: center; }
+.wd-key { flex: 1 1 0; max-width: 44px; height: 52px; padding: 0; border: 0; border-radius: 6px; cursor: pointer;
+  background: #E3EAE7; color: var(--ink, #0E2A33); font-family: var(--body, system-ui); font-weight: 600; font-size: 15px; text-transform: uppercase;
+  touch-action: manipulation; }
+.wd-key.wide { max-width: 68px; flex-grow: 1.5; font-size: 12px; }
+.wd-key:hover { filter: brightness(.95); }
+.wd-key:focus-visible, .wd-new:focus-visible { outline: 3px solid var(--accent, #1D7566); outline-offset: 2px; }
+.wd-key.ok, .wd-key.near { color: #fff; }
+.wd-key.ok { background: var(--wd-ok); } .wd-key.near { background: var(--wd-near); } .wd-key.no { background: #C3CECA; color: #3E5259; }
+.wd-new { font-family: var(--mono, monospace); font-size: 13px; padding: 8px 14px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line, #D3DEDA); background: var(--paper, #F2F5F3); color: var(--ink, #0E2A33); }
+.wd-legend { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin: 0; font-size: 13px; color: var(--muted, #536A72); }
+.wd-legend span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.wd-legend .l-ok::before { background: var(--wd-ok); } .wd-legend .l-near::before { background: var(--wd-near); } .wd-legend .l-no::before { background: var(--wd-no); }
+.wd-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .wd-row.shake { animation: none; } }
+</style>
+
+<div class="wd" id="wordle-game">
+  <div class="wd-board" aria-hidden="true"></div>
+  <p class="wd-status">Loading word list…</p>
+  <p class="wd-sr" role="status" aria-live="polite"></p>
+  <div class="wd-keys" aria-label="Keyboard"></div>
+  <p class="wd-legend"><span class="l-ok">Right letter, right spot</span><span class="l-near">In the word, wrong spot</span><span class="l-no">Not in the word</span></p>
+  <button type="button" class="wd-new">New word</button>
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById("wordle-game");
+  if (!root) return;
+  var board = root.querySelector(".wd-board"), keysEl = root.querySelector(".wd-keys"),
+      status = root.querySelector(".wd-status"), sr = root.querySelector(".wd-sr"), newBtn = root.querySelector(".wd-new");
+  var ROWS = 6, COLS = 5, words = [], wordSet = {}, answer = "", guesses = [], current = "", over = true;
+  var rank = { no: 1, near: 2, ok: 3 }, keyState = {};
+
+  // Board
+  var tiles = [];
+  for (var r = 0; r < ROWS; r++) {
+    var row = document.createElement("div"); row.className = "wd-row"; tiles.push([]);
+    for (var c = 0; c < COLS; c++) {
+      var t = document.createElement("div"); t.className = "wd-tile"; row.appendChild(t); tiles[r].push(t);
+    }
+    board.appendChild(row);
+  }
+
+  // On-screen keyboard
+  var layout = ["qwertyuiop", "asdfghjkl", "+zxcvbnm-"], keyBtns = {};
+  layout.forEach(function (line) {
+    var krow = document.createElement("div"); krow.className = "wd-krow";
+    line.split("").forEach(function (ch) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "wd-key";
+      if (ch === "+") { b.textContent = "Enter"; b.classList.add("wide"); b.dataset.k = "Enter"; }
+      else if (ch === "-") { b.textContent = "\u232B"; b.classList.add("wide"); b.dataset.k = "Backspace"; b.setAttribute("aria-label", "Delete"); }
+      else { b.textContent = ch; b.dataset.k = ch; keyBtns[ch] = b; }
+      b.addEventListener("pointerdown", function (e) { e.preventDefault(); }); // keep focus off the key
+      b.addEventListener("click", function () { press(b.dataset.k); });
+      krow.appendChild(b);
+    });
+    keysEl.appendChild(krow);
+  });
+
+  function say(msg, spoken) { status.textContent = msg; sr.textContent = spoken || msg; }
+
+  // Standard scoring: greens first, then yellows only for letters not already used up.
+  function score(guess) {
+    var res = ["no", "no", "no", "no", "no"], left = {};
+    for (var i = 0; i < COLS; i++) {
+      if (guess[i] === answer[i]) res[i] = "ok"; else left[answer[i]] = (left[answer[i]] || 0) + 1;
+    }
+    for (var j = 0; j < COLS; j++) {
+      if (res[j] !== "ok" && left[guess[j]]) { res[j] = "near"; left[guess[j]]--; }
+    }
+    return res;
+  }
+
+  function drawRow(r, text, res) {
+    for (var c = 0; c < COLS; c++) {
+      var t = tiles[r][c], ch = text[c] || "";
+      t.textContent = ch;
+      t.className = "wd-tile" + (ch ? " filled" : "") + (res ? " " + res[c] : "");
+    }
+  }
+
+  function press(k) {
+    if (over) return;
+    if (k === "Enter") return submit();
+    if (k === "Backspace") { current = current.slice(0, -1); drawRow(guesses.length, current); return; }
+    if (/^[a-z]$/.test(k) && current.length < COLS) { current += k; drawRow(guesses.length, current); }
+  }
+
+  function shake() {
+    var row = board.children[guesses.length];
+    row.classList.remove("shake"); void row.offsetWidth; row.classList.add("shake");
+  }
+
+  function submit() {
+    if (current.length < COLS) { say("Not enough letters"); shake(); return; }
+    if (!wordSet[current]) { say("Not in the word list"); shake(); return; }
+    var res = score(current), r = guesses.length;
+    drawRow(r, current, res);
+    for (var i = 0; i < COLS; i++) {
+      var ch = current[i];
+      if (!keyState[ch] || rank[res[i]] > rank[keyState[ch]]) {
+        keyState[ch] = res[i]; keyBtns[ch].className = "wd-key " + res[i];
+      }
+    }
+    var spoken = current.toUpperCase() + ": " + current.split("").map(function (ch, i) {
+      return ch.toUpperCase() + " " + (res[i] === "ok" ? "correct" : res[i] === "near" ? "wrong spot" : "not in word");
+    }).join(", ");
+    guesses.push(current);
+    if (current === answer) { over = true; say("You win! Solved in " + guesses.length + (guesses.length === 1 ? " guess." : " guesses.")); newBtn.focus({ preventScroll: true }); return; }
+    current = "";
+    if (guesses.length === ROWS) { over = true; say("Out of guesses. The word was " + answer.toUpperCase() + "."); newBtn.focus({ preventScroll: true }); return; }
+    var left = ROWS - guesses.length;
+    say(left + (left === 1 ? " guess" : " guesses") + " left", spoken + ". " + left + " left.");
+  }
+
+  function newGame() {
+    if (!words.length) return;
+    answer = words[Math.floor(Math.random() * words.length)];
+    guesses = []; current = ""; keyState = {}; over = false;
+    for (var r = 0; r < ROWS; r++) drawRow(r, "");
+    Object.keys(keyBtns).forEach(function (ch) { keyBtns[ch].className = "wd-key"; });
+    say("Guess the five-letter word. You have six tries.");
+  }
+
+  // Physical keyboard: only when focus is on the page itself or inside the game.
+  document.addEventListener("keydown", function (e) {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    var tgt = e.target;
+    if (tgt !== document.body && !root.contains(tgt)) return;
+    if (tgt === newBtn) return;
+    var k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    if (k === "Enter" || k === "Backspace" || /^[a-z]$/.test(k)) {
+      if (over) return;
+      e.preventDefault(); press(k);
+    }
+  });
+
+  newBtn.addEventListener("click", newGame);
+
+  fetch("code/wordlewords.csv")
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function (txt) {
+      txt.split(/\r?\n/).forEach(function (line) {
+        var w = line.split(",")[0].trim().toLowerCase();
+        if (/^[a-z]{5}$/.test(w) && !wordSet[w]) { wordSet[w] = true; words.push(w); }
+      });
+      newGame();
+    })
+    .catch(function () { say("Couldn't load the word list. Try refreshing the page."); });
+})();
+</script>
 <div class="lh-finding">
 <p><strong>What we built:</strong> A fully playable Wordle in Java: six guesses at a random five-letter word, with input validation and color-coded feedback. The game is built on arrays, chosen because the board size is fixed and needs fast access with no insertions.</p>
 </div>
 
 
-</div><div class="lh-materials"><a class="lh-btn primary" href="write-up.pdf" target="_blank" rel="noopener">Open write-up<span class="lh-mono">PDF</span></a><a class="lh-btn" href="slides.pdf" target="_blank" rel="noopener">Open slides<span class="lh-mono">PDF</span></a><a class="lh-btn" href="https://github.com/ehealy19/ehealy19.github.io/tree/main/projects/wordle/code" target="_blank" rel="noopener">Java code ↗<span class="lh-mono">code</span></a></div></div><div class="lh-facts"><dl><div><dt>Course</dt><dd>CMSC 106: Introduction to Data Structures</dd></div><div><dt>School</dt><dd>Haverford College</dd></div><div><dt>When</dt><dd>Fall 2023</dd></div><div><dt>Team</dt><dd>Team of 2</dd></div><div><dt>Tools</dt><dd><div class="lh-tools"><span class="lh-tool">Java</span><span class="lh-tool">Data structures</span></div></dd></div><div><dt>Materials</dt><dd>Write-up, Slides, Java code</dd></div></dl></div></div><section class="lh-viewer" data-lh-viewer="" data-thumb="thumb.jpg"><div class="lh-viewer-bar"><div class="tabs"><button type="button" data-type="pdf" data-src="write-up.pdf" aria-pressed="false">Write-up</button><button type="button" data-type="pdf" data-src="slides.pdf" aria-pressed="false">Slides</button></div><a data-open="" href="#" target="_blank" rel="noopener">Open in new tab ↗</a></div><div class="lh-stage"><img src="thumb.jpg" alt=""></div></section></div></div>
+</section></div><div class="lh-materials"><a class="lh-btn primary" href="write-up.pdf" target="_blank" rel="noopener">Open write-up<span class="lh-mono">PDF</span></a><a class="lh-btn" href="slides.pdf" target="_blank" rel="noopener">Open slides<span class="lh-mono">PDF</span></a><a class="lh-btn" href="https://github.com/ehealy19/ehealy19.github.io/tree/main/projects/wordle/code" target="_blank" rel="noopener">Java code ↗<span class="lh-mono">code</span></a></div></div><div class="lh-facts"><dl><div><dt>Course</dt><dd>CMSC 106: Introduction to Data Structures</dd></div><div><dt>School</dt><dd>Haverford College</dd></div><div><dt>When</dt><dd>Fall 2023</dd></div><div><dt>Team</dt><dd>Team of 2</dd></div><div><dt>Tools</dt><dd><div class="lh-tools"><span class="lh-tool">Java</span><span class="lh-tool">Data structures</span></div></dd></div><div><dt>Materials</dt><dd>Write-up, Slides, Java code</dd></div></dl></div></div><section class="lh-viewer" data-lh-viewer="" data-thumb="thumb.jpg"><div class="lh-viewer-bar"><div class="tabs"><button type="button" data-type="pdf" data-src="write-up.pdf" aria-pressed="false">Write-up</button><button type="button" data-type="pdf" data-src="slides.pdf" aria-pressed="false">Slides</button></div><a data-open="" href="#" target="_blank" rel="noopener">Open in new tab ↗</a></div><div class="lh-stage"><img src="thumb.jpg" alt=""></div></section></div></div>
+
 
 
 <script id="quarto-html-after-body" type="application/javascript">

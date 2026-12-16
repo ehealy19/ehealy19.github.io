@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "projects/wordle/index.html#play-it",
+    "href": "projects/wordle/index.html#play-it",
+    "title": "Wordle in Java",
+    "section": "Play it",
+    "text": "Play it\nA browser version of our Java game, ported to JavaScript. It uses the same 5,757-word list and the same rules: six guesses at a random five-letter word, and every guess must be a real word from the list. Type on your keyboard or tap the keys below.\n\n\n\n\n  \n  Loading word list…\n  \n  \n  Right letter, right spotIn the word, wrong spotNot in the word\n  New word\n\n\n\n\nWhat we built: A fully playable Wordle in Java: six guesses at a random five-letter word, with input validation and color-coded feedback. The game is built on arrays, chosen because the board size is fixed and needs fast access with no insertions."
+  },
+  {
     "objectID": "projects/movie-recommender/index.html#try-it-yourself",
     "href": "projects/movie-recommender/index.html#try-it-yourself",
     "title": "Smart Movie Recommender",
