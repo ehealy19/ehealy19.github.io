@@ -14,7 +14,7 @@ kind: "Website"
 tools: ["Supervised learning", "Unsupervised learning", "Yelp data"]
 materials:
   - label: "Project site"
-    url: https://ehealy.georgetown.domains/Yelp/
+    file: site/index.html
     type: site
 ---
 

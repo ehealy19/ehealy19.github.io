@@ -15,7 +15,7 @@ kind: "Website"
 tools: ["Data visualization"]
 materials:
   - label: "Project site"
-    url: https://ehealy.georgetown.domains/Scholarship/home.html
+    file: site/index.html
     type: site
 ---
 <!-- Optional: write extra text here (results, your role, a figure). If left empty, the description above is shown. -->

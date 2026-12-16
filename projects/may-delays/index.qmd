@@ -15,7 +15,7 @@ kind: "Website"
 tools: ["SQL", "Data visualization"]
 materials:
   - label: "Project site"
-    url: https://ehealy.georgetown.domains/SQL/
+    file: site/index.html
     type: site
 ---
 
